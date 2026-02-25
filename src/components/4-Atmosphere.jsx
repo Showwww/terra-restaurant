@@ -3,7 +3,7 @@ export default function Atmosphere() {
     <section className="atmosphere" id="atmosphere">
       <div className="atmosphere-image">
         <img
-          src="../../public/images/atmosphere/atmosphere.png"
+          src="/images/atmosphere/atmosphere.png"
           alt="Ресторан"
           loading="lazy"
         />
