@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# SPA: всі шляхи → index.html (усуває 404 при оновленні / прямому посиланні)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = true
